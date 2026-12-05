@@ -31,7 +31,7 @@ export const INCOME_REGISTRY_WAVE_1: IncomeLaneEntry[] = [
       'Marketplace positioning PR #179 merged to main; fixed-scope offer work tracked in #18/#19.',
     primaryBlocker: 'Consistent outbound / marketplace acquisition.',
     nextRevenueAction:
-      'Publish and use the sharpened commercial page; qualify and apply to highest-value matching leads; attach public proof.',
+      'Focused paid-access repair page publication is complete under #18/#19; reuse it and qualify existing leads after factual postal/sender details and channel authority are satisfied; no qualified sale inferred.',
     class: 'Cash now',
     illustrativeScore: {
       demand: 4,
